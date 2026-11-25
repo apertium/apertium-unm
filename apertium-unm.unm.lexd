@@ -742,9 +742,10 @@ LEXICON VerbRootAI(2)
 wëlamàls:{w}{e}lamàls{IU}  <iv><aa> # "feel well"
 tixëm:tixëm{w}{IU}      <iv><aa> # "bathe"    # w
 tixëm:tixàm{w}{IU}      <iv><aa> # "bathe"   ! Dir/LR
-alam:{t}alam{IU}        <iv><aa> # "be frightened/scared" "корк"
-wishas:wishas{IU}       <iv><aa> # "be frightened/startled" "чочу"
-mikentam:mikentam       <iv><aa> # "do something"
+alëm:{t}alëm{IU}        <iv><aa> # "be frightened; be afraid; be scared"
+alëm:{t}alàm{IU}        <iv><aa> # "be frightened; be afraid; be scared" ! Dir/LR ! "корк"
+wishas:wishas{IU}       <iv><aa> # "be frightened; be startled" ! "чочу"
+mikentam:mikëntàm       <iv><aa> # "do something"
 pils:pils{IU}           <iv><aa> # "be clean"
 
 # Lesson 2

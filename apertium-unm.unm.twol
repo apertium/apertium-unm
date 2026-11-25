@@ -70,6 +70,9 @@ Vx:Vy <=> :Cons _ [ :Cons :Cons ]/[ :0 - [ EpentheticVs: ] ]* ;
 "ëwë as u"
 %{e%}:u <=> .#. :Cons _ (%>:) %{w%}: %{e%}: :Cons ;
 
+"{e} as ë in some contexts"   ! wëlamàlsu
+%{e%}:ë <=> %{w%}:w _ :0* :Cons ;
+
 "{y} as y after e and i"
 %{y%}:y <=> [ :e | :i ]/:0* _ ;
 
