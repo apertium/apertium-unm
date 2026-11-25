@@ -7,9 +7,11 @@ lang1="unm"
 lang2="eng"
 reGloss = re.compile(r"\"(.*)\"")
 re2ndCol = re.compile(r".*?\s+(<.*>)")
-entryline = "<e><l>{}{}</l><r>{}{}</r></e>"
+entryline = "<e><p><l>{}{}</l><r>{}{}</r></p></e>"
 tagtemplate = "<s n=\"{}\"/>"
-
+removeWordList = r"someone|something|(\ it)|oneself|\?"
+removeWords = re.compile(r"( ("+removeWordList+")|("+removeWordList+") |("+removeWordList+"))")
+dontParse = re.compile(r"[<>]")
 taglist = {
 	"AdjMorph": (["adj"], ["adj"]),
 	"Preverb-Lex": (["vaux"], ["vbmod"]),
@@ -52,7 +54,7 @@ with open(os.path.join("../", "apertium-"+lang1+"."+lang1+".lexd"), 'r') as lexd
 			elif "PATTERN" in uncommentedline and "PATTERNS" not in uncommentedline:
 				tags = None
 			else:
-				if tags:
+				if tags and "+" not in lexdline:
 					lang1tags = ""
 					lang2tags = ""
 					for tag in tags[0]:
@@ -62,6 +64,7 @@ with open(os.path.join("../", "apertium-"+lang1+"."+lang1+".lexd"), 'r') as lexd
 					if ":" in lexdline:
 						lang1lemma = uncommentedline.split(':')[0]
 						lang1lemma = lang1lemma.replace("\\ ", "<b/>")
+						lang1lemma = lang1lemma.replace("<vaux>+", "<b/>")
 						if len(line)>1:
 							if lexname in extraTags and " " in line[0]:
 								#print(line[0])
@@ -72,9 +75,11 @@ with open(os.path.join("../", "apertium-"+lang1+"."+lang1+".lexd"), 'r') as lexd
 							result = reGloss.search(line[1].strip())
 							if result:
 								lang2lemmas = result.group(1)
-								for lemma in re.split("[,;]", lang2lemmas):
+								for lemma in re.split("[,;/]", lang2lemmas):
 									lemma = re.sub(r"\(.*?\)", "", lemma)
 									lemma = lemma.strip(' !')
+									lemma = removeWords.sub("", lemma)
+									#print(lemma)
 									lang2lemma = lemma.replace(" ", "<b/>")
 									outline = entryline.format(lang1lemma, lang1tags, lang2lemma, lang2tags)
 									print(outline)
