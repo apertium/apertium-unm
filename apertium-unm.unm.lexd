@@ -643,6 +643,8 @@ xès:xès                 # "skin"
 pèhpichkwik:pèhpichkwik # "(wild) carrot" CHECK: diacritics
 òhtas:òhtas             # "doll"
 tipas:tipas             # "chicken"
+pukwès:pukwès           # "mouse"
+ahtuhweyòk:ahtuhweyòk   # "venison"
 
 
 LEXICON NounRoot-Inan[optPoss]
@@ -756,6 +758,7 @@ puhùntèk:puhùntèk       # "room; office"
 pampil:pampil           # "paper"
 maehëlan:maehëlan       # "meeting; gathering; assembly"
 mehëmalamùntikaon:mehëmalamùntikaon  # "store"
+akontpèpi:akontpèpi     # "kerchief; scarf; bandana"
 
 
 LEXICON NounRoot-Family(2)
@@ -961,6 +964,8 @@ pakuwe:pakuwe           <iv><aa> # "make a lot of noise"
 nshukëlàpònhe:nshukëlàpònhe  <iv><aa> # "bake cake"
 pëmihëla:pëmihëla       <iv><aa> # "fly; go by airplane"
 chaksitèxi:chaksitèxi   <iv><aa> # "bump one's foot"
+wèhul:wèhul             <iv><aa> # "howl"
+kiike:kiike             <iv><aa> # "visit"
 
 
 LEXICON VerbRootTI(2)
@@ -979,7 +984,7 @@ alënëm:alënëm           <tv><nn> # "touch it"
 
 nem:nem                 <tv><nn> # "see it"
 pënam:p{_w}ënam         <tv><nn> # "look at it"
-wixeni:wixeni           <tv><nn> # "cook it"
+wixëni:wixëni           <tv><nn> # "cook it"
 katatàm:k{Å}tatàm       <tv><nn> # "want it"
 katutàm:katutàm         <tv><nn> # "want to eat it"
 shinkatàm:shinkatàm     <tv><nn> # "hate it"
@@ -1074,6 +1079,8 @@ wtëna:wtëna             <tv><aa> # "pull"
 punih:punih             <tv><aa> # "leave someone alone"
 pèchim:pèchim           <tv><aa> # "call to oneself"
 pahòka:pahòka           <tv><aa> # "be affectionate to someone"
+katala:katala           <tv><aa> # "want"
+kiikàm:kiikàm           <tv><aa> # "visit"
 
 
 LEXICON AdjLex
