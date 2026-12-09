@@ -759,6 +759,7 @@ pampil:pampil           # "paper"
 maehëlan:maehëlan       # "meeting; gathering; assembly"
 mehëmalamùntikaon:mehëmalamùntikaon  # "store"
 akontpèpi:akontpèpi     # "kerchief; scarf; bandana"
+chìmìni:chìmìni         # "chimney"   CHECK: N-INAN
 
 
 LEXICON NounRoot-Family(2)
@@ -966,6 +967,9 @@ pëmihëla:pëmihëla       <iv><aa> # "fly; go by airplane"
 chaksitèxi:chaksitèxi   <iv><aa> # "bump one's foot"
 wèhul:wèhul             <iv><aa> # "howl"
 kiike:kiike             <iv><aa> # "visit"
+këkchëkwi:këkchëkwi     <iv><aa> # "move around; squirm"
+achichkoli:{t}achichkoli <iv><aa> # "be upside down"
+amihële:amihële         <iv><aa> # "fall over; fall down; blow down"
 
 
 LEXICON VerbRootTI(2)
@@ -1014,7 +1018,7 @@ pëmëxòhtu:pëmëxòhtu     <tv><nn> # "carry it on"
 ànkhìtu:ànkhìtu         <tv><nn> # "lose it"
 këchkënëm:k{_w}ëchkënëm <tv><nn> # "detach it"
 luwe:{t}{e}luwe         <tv><nn> # "say it"
-michi:m{_w}ich{IU}      <tv><nn> # "eat it"
+michi:m{_w}ichi         <tv><nn> # "eat it"
 pètu:p{_w}ètu           <tv><nn> # "bring it; wait for it"
 mëshënëm:m{_w}ëshënëm   <tv><nn> # "get it"
 wiàmxkhàm:wiàmxkhàm     <tv><nn> # "stir it"
