@@ -1034,6 +1034,7 @@ lekham:{t}{e}lekham     <tv><nn> # "write it; mark it; mark rows in a garden"
 lekham:lekham           <tv><nn> # "write it; mark it; mark rows in a garden"  # Dir/LR
 lekham:lekham           <tv><nn> # "owe it"  # Dir/LR
 lekham:lekham           <tv><nn> # "have credit"  # Dir/LR
+këlëstàm:këlëstàm       <tv><nn> # "listen to it"
 
 
 
@@ -1090,6 +1091,7 @@ pèchim:pèchim           <tv><aa> # "call to oneself"
 pahòka:pahòka           <tv><aa> # "be affectionate to someone"
 katala:katala           <tv><aa> # "want"
 kiikàm:kiikàm           <tv><aa> # "visit"
+këlësta:këlësta         <tv><aa> # "listen to someone"
 
 
 LEXICON AdjLex
